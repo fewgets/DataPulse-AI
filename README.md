@@ -16,7 +16,7 @@
 </p>
 
 <p>
-  <a href="https://fewgets.github.io/DataPulse-FYP/"><b>Team page</b></a> · <a href="#-autopilot-the-multi-agent-data-scientist"><b>Autopilot</b></a> · <a href="#-medallion-warehouse-bronze--silver--gold"><b>Warehouse</b></a> · <a href="#-ai-copilot"><b>Copilot</b></a> · <a href="#-team"><b>Team</b></a>
+  <a href="https://fewgets.github.io/DataPulse-AI/"><b>Team page</b></a> · <a href="#-autopilot-the-multi-agent-data-scientist"><b>Autopilot</b></a> · <a href="#-medallion-warehouse-bronze--silver--gold"><b>Warehouse</b></a> · <a href="#-ai-copilot"><b>Copilot</b></a> · <a href="#-team"><b>Team</b></a>
 </p>
 
 </div>
